@@ -10,15 +10,15 @@
 
 Now download wampserver, https://www.wampserver.com/en/, and install it:
 
-Choose the language.
-Accept the license.
-Choose these components: PHP, MariaDB, MySQL
+* Choose the language.
+* Accept the license.
+* Choose these components: PHP, MariaDB, MySQL
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
 
-Choose folder destination (Should be Local Disk C:) and now install.
+* Choose folder destination (Should be Local Disk C:) and now install.
 
-Optional, Change the browser: 
+* Optional, Change the browser: 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
