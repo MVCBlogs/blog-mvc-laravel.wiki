@@ -74,3 +74,16 @@ Download Composer, https://getcomposer.org/download/, and **install for all user
 Then just click **"next"** until installation is over. Then check in your System Symbol by writing: **_composer --version_**
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jbQPk7p/Imagen16.png" alt="Imagen16" border="0"></a>
+
+## Visual Studio Code
+
+Download and install Visual Studio Code(Select your current O.S): https://code.visualstudio.com/download.
+
+## GitHub
+
+Download the project from GitHub -> https://github.com/MVCBlogs/blog-mvc-laravel (Download it as a .zip):
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/xMsPBPT/Imagen17.png" alt="Imagen17" border="0"></a>
+
+
+
