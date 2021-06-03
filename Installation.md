@@ -61,6 +61,10 @@ Copy here and accept:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/sws1gLk/Imagen13.png" alt="Imagen13" border="0"></a>
 
-Check if it’s really installed by opening **System Symbol** and writing: php --version
+Check if it’s really installed by opening **System Symbol** and writing:_** php --version**_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/9Yq54Np/Imagen14.png" alt="Imagen14" border="0"></a>
+
+## Composer
+
+Download and install Composer, https://getcomposer.org/download/ 
