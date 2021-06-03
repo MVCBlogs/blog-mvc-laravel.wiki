@@ -85,7 +85,7 @@ Download the project from GitHub -> https://github.com/MVCBlogs/blog-mvc-laravel
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/xMsPBPT/Imagen17.png" alt="Imagen17" border="0"></a>
 
-Open Visual Studio and open the folder (Once you have unzipped it), on left side should look like this:
+Open Visual Studio and open the project folder (Once you have unzipped it), on left side should look like this:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jHkNFKh/Imagen18.png" alt="Imagen18" border="0"></a>
 
