@@ -40,3 +40,15 @@ Then, we click in “**New**” and write the name **blog_laravel** and create i
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
 ## PHP Configuration
+
+Now PHP is installed but we need to configurate it in our system like this, search for:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zr7x2cF/Imagen8.png" alt="Imagen8" border="0"></a>
+
+Then, follow the next steps:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/F37ms3L/varia1.png" alt="varia1" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/4WTg5cZ/varia2.png" alt="varia2" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vdQzyN4/varia3.png" alt="varia3" border="0"></a>
