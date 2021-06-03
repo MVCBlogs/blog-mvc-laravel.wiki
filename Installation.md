@@ -56,3 +56,7 @@ Then, follow the next steps:
 To add PHP, go to _Local Disk C->WAMP64->BIN->PHP->PHP7.3.21_ and select the address:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/wpZqKSk/Imagen12.png" alt="Imagen12" border="0"></a>
+
+Copy here and accept:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/YNDsfwK/Imagen13.png" alt="Imagen13" border="0"></a>
