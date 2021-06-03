@@ -67,4 +67,10 @@ Check if it’s really installed by opening **System Symbol** and writing:_** ph
 
 ## Composer
 
-Download and install Composer, https://getcomposer.org/download/ 
+Download Composer, https://getcomposer.org/download/, and **install for all users**:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/TwtLjS8/Imagen15.png" alt="Imagen15" border="0"></a>
+
+Then just click **"next"** until installation is over. Then check in your System Symbol by writing: **_composer --version_**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/jbQPk7p/Imagen16.png" alt="Imagen16" border="0"></a>
