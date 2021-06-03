@@ -47,7 +47,7 @@ Now PHP is installed but we need to configurate it in our system like this, sear
 
 Then, follow the next steps:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/F37ms3L/varia1.png" alt="varia1" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/mGyWjK8/nuev.png" alt="nuev" border="0"></a>
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/4WTg5cZ/varia2.png" alt="varia2" border="0"></a>
 
