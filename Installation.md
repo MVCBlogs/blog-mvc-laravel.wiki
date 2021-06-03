@@ -18,7 +18,7 @@ Now download wampserver, https://www.wampserver.com/en/, and install it:
 
 * Choose folder destination (Should be Local Disk C:) and now install.
 
-* Optional, Change the browser: 
+* **Optional**, Change the browser: 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
@@ -28,7 +28,7 @@ Now Start WampServer and wait for a few minutes until all services are running (
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
-_If it does not work, **restart all services** or you can use another program:_
+_If it does not work, **restart all services** or use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
 
 Now we need to create a database, so we need to go to http://127.0.0.1/phpmyadmin/ and write in username **“root”** and we’ll get access:
