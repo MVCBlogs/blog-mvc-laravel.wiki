@@ -28,5 +28,5 @@ Now Start WampServer and wait for a few minutes until all services are running (
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
-_If it does not work, restart all services or you can use another program:_
+_If it does not work, **restart all services** or you can use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
