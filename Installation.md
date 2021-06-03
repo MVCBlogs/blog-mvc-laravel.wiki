@@ -24,4 +24,4 @@ Now download wampserver, https://www.wampserver.com/en/, and install it:
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
 
 
-Now Start WampServer and wait for a few minutes until all services are running (color green means it):
+Now Start WampServer and wait for a few minutes until all services are running (green color means it):
