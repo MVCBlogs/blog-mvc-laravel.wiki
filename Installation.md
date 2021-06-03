@@ -30,3 +30,13 @@ Now Start WampServer and wait for a few minutes until all services are running (
 
 _If it does not work, **restart all services** or you can use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
+
+Now we need to create a database, so we need to go to http://127.0.0.1/phpmyadmin/ and write in username **“root”** and we’ll get access:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
+
+Then, we click in “**New**” and write the name **blog_laravel** and create it.
+
+<a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
+
+## PHP Configuration
