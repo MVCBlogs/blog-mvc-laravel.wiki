@@ -59,4 +59,8 @@ To add PHP, go to _Local Disk C->WAMP64->BIN->PHP->PHP7.3.21_ and select the add
 
 Copy here and accept:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/YNDsfwK/Imagen13.png" alt="Imagen13" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/sws1gLk/Imagen13.png" alt="Imagen13" border="0"></a>
+
+Check if it’s really installed by opening **System Symbol** and writing: php --version
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/9Yq54Np/Imagen14.png" alt="Imagen14" border="0"></a>
