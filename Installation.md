@@ -91,6 +91,8 @@ Open Visual Studio and open the project folder (Once you have unzipped it), on l
 
 Now go to “**Terminal**” and click in “**New terminal**” And write **_composer install_**:
 
+<a href="https://ibb.co/PZhjCvK"><img src="https://i.ibb.co/7JWCydP/terminalpython.png" alt="terminalpython" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/sKRZ4pQ/Imagen19.png" alt="Imagen19" border="0"></a>
 
 Now we need to create a **_.env_** file:
