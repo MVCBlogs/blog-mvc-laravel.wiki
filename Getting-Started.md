@@ -39,3 +39,29 @@ Xampp -> https://www.apachefriends.org/es/download.html
 5. Click on **New**, write the name **blog_laravel** and create it.
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
+
+## PHP Configuration
+
+1. Search for environment variables on your O.S:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zr7x2cF/Imagen8.png" alt="Imagen8" border="0"></a>
+
+2. follow the next steps:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/mGyWjK8/nuev.png" alt="nuev" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/4WTg5cZ/varia2.png" alt="varia2" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vdQzyN4/varia3.png" alt="varia3" border="0"></a>
+
+3. Go to _Local Disk C->WAMP64->BIN->PHP->PHP7.3.21_ and select the address:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/wpZqKSk/Imagen12.png" alt="Imagen12" border="0"></a>
+
+4. Copy here and accept:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/sws1gLk/Imagen13.png" alt="Imagen13" border="0"></a>
+
+5. Check if it’s really installed by opening **System Symbol** and writing: `php --version`
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/9Yq54Np/Imagen14.png" alt="Imagen14" border="0"></a>
