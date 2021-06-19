@@ -14,4 +14,4 @@ Web application constructs from two parts: server-side and client-side. The clie
 
 Project folder on Open Visual Studio:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/27X6CRW/laravel-vs.png" alt="laravel-vs" border="0"></a><br /><a target='_blank' href='https://es.imgbb.com/'>imagenes para un avatar</a><br />
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/27X6CRW/laravel-vs.png" alt="laravel-vs" border="0">
