@@ -1,0 +1,1 @@
+[Home](https://github.com/MVCBlogs/blog-mvc-laravel/wiki) | [Getting Started](https://github.com/MVCBlogs/blog-mvc-laravel/wiki/Getting-Started) | [How it Works](https://github.com/MVCBlogs/blog-mvc-laravel/wiki/How-it-Works) |  [How to Use](https://github.com/MVCBlogs/blog-mvc-laravel/wiki/How-to-Use)
