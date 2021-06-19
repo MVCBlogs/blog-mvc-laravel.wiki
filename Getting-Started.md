@@ -1,0 +1,41 @@
+# Requirements
+* Visual Studio Code
+* PHP (Programming Language) and Composer (Dependencies Manager)
+* Wampserver
+# Installation
+## Wampserver
+1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x86 and x64):
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/QvgM0KN/visual.png" alt="visual" border="0"></a>
+
+2. Download WampServer: https://www.wampserver.com/en/, and install it:
+
+* Choose the language.
+* Accept the license.
+* Choose these components: PHP, MariaDB, and MySQL
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
+
+* Choose folder destination (it should be Local Disk C) and then install.
+
+* Change the browser (**Optional step**): 
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
+
+
+3. Start WampServer and wait for a few minutes until all services are running (green color means it):
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
+
+_If it does not work, **restart all services** or use another program:_
+Xampp -> https://www.apachefriends.org/es/download.html 
+
+4. Create a database, go to http://127.0.0.1/phpmyadmin/ and write in username **root** and we’ll get access:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
+
+5. Click on **New**, write the name **blog_laravel** and create it.
+
+<a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
