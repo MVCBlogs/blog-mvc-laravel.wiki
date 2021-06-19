@@ -31,3 +31,5 @@
 8. Enter the following URL from a web browser: `http://127.0.0.1:8000`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jDXmLkG/Imagen25.png" alt="Imagen25" border="0"></a>
+
+# Functionalities
