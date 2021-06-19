@@ -8,10 +8,12 @@ A post contains an id, a title, a description, and some timestamps. A comment is
 
 Web application constructs from two parts: server-side and client-side. The client-side or front-end is the user interface on the website that users interact with; it is developed with HTML, CSS, and JavaScript. The server-side serves all the information to the client-side. MVC frameworks allow developers to develop both back-end and front-end code over a single application. Then, clients use web browsers to communicate with the server-side (through HTTP requests), which allow the user to navigate on the web pages. For database communication, Laravel uses **Eloquent** as ORM.
 
-<a href="https://ibb.co/gWZV9ZG"><img src="https://i.ibb.co/5jhF4hd/Proyecto-Base-Four-architectures-Laravel-Architecture.png" alt="Proyecto-Base-Four-architectures-Laravel-Architecture" border="0"></a>
+<a href="https://ibb.co/bXYpry6"><img src="https://i.ibb.co/sqcLFDg/Proyecto-Base-Four-architectures-Laravel-Architecture-1.png" alt="Proyecto-Base-Four-architectures-Laravel-Architecture-1" border="0"></a>
 
 ## Blog MVC Laravel
 
 Project folder on Open Visual Studio:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/27X6CRW/laravel-vs.png" alt="laravel-vs" border="0">
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/k2jkPnM/laravelcarpetas1.png" alt="laravelcarpetas1" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/yd33qtd/laravelcarpetas2ne.png" alt="laravelcarpetas2ne" border="0"></a>
