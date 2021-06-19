@@ -46,7 +46,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/zr7x2cF/Imagen8.png" alt="Imagen8" border="0"></a>
 
-2. follow the next steps:
+2. Follow the next steps:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/mGyWjK8/nuev.png" alt="nuev" border="0"></a>
 
@@ -65,3 +65,27 @@ Xampp -> https://www.apachefriends.org/es/download.html
 5. Check if it’s really installed by opening **System Symbol** and writing: `php --version`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/9Yq54Np/Imagen14.png" alt="Imagen14" border="0"></a>
+
+## Composer
+
+1. Download Composer, https://getcomposer.org/download/ and **install for all users**:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/TwtLjS8/Imagen15.png" alt="Imagen15" border="0"></a>
+
+2. Click **"next"** until installation is over. Then check in your System Symbol by writing: `composer --version`
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/jbQPk7p/Imagen16.png" alt="Imagen16" border="0"></a>
+
+## Visual Studio Code
+
+1. Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
+
+## Blog MVC Laravel
+
+1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-laravel/ (download it as a .zip):
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/xMsPBPT/Imagen17.png" alt="Imagen17" border="0"></a>
+
+2. Open Visual Studio and open the project folder (once you have unzipped it), on left side should look like this:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/27X6CRW/laravel-vs.png" alt="laravel-vs" border="0">
