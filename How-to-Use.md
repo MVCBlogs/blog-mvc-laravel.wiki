@@ -12,7 +12,7 @@
 
 <a href="https://ibb.co/sbwHtBT"><img src="https://i.ibb.co/0mMtQw0/Imagen20.png" alt="Imagen20" border="0"></a>
 
-4. Copy **everything** what’s inside “_**.env.example**_” in “_**.env**_” and save it(Ctrl+S)
+4. Copy **everything** what’s inside “_**.env.example**_” to “_**.env**_” and save it(Ctrl+S)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/gzk4P03/Imagen21.png" alt="Imagen21" border="0"></a>
 
