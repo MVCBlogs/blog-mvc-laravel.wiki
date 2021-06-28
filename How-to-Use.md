@@ -6,7 +6,7 @@
 
 2. Write: `composer install`
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/sKRZ4pQ/Imagen19.png" alt="Imagen19" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/F0RQB9F/laravelexecution.png" alt="laravelexecution" border="0"></a>
 
 3. Create a **_.env_** file
 
@@ -18,15 +18,15 @@
 
 5. Go back to terminal and write: `php artisan key:generate`
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/qnRYhkr/Imagen22.png" alt="Imagen22" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/DzCr3xN/laravelexecution2.png" alt="laravelexecution2" border="0"></a>
 
 6. Write: `php artisan migrate`
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/Gp7H6SJ/Imagen23.png" alt="Imagen23" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/QXtbsfV/laravelexecution3.png" alt="laravelexecution3" border="0"></a>
 
 7. Write: `php artisan serve`
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/tzf320J/Imagen24.png" alt="Imagen24" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8mf2LFs/laravelexecution4.png" alt="laravelexecution4" border="0"></a>
 
 8. Enter the following URL from a web browser: `http://127.0.0.1:8000`
 
