@@ -46,15 +46,15 @@
 
 <a href="https://ibb.co/VY06bbs"><img src="https://i.ibb.co/7txhBBq/applaravel11.png" alt="applaravel11" border="0"></a>
 
-<a href="https://ibb.co/kGTbWx1"><img src="https://i.ibb.co/YNSnq3Z/Djangonew.png" alt="Djangonew" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ZV7X9bL/laravelnew.png" alt="laravelnew" border="0"></a>
 
 2. Comments Creation -> Click on Post Title and fill the form
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/NVjm96q/post1.png" alt="post1" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/F8KZnsV/Laravel-Comment1.png" alt="Laravel-Comment1" border="0"></a>
 
-<a href="https://ibb.co/KGkHZ1L"><img src="https://i.ibb.co/pP8pDmR/comment2.png" alt="comment2" border="0"></a>
+<a href="https://ibb.co/2vvVjJQ"><img src="https://i.ibb.co/LxxjCKW/Laravel-Comment2.png" alt="Laravel-Comment2" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/YjRxgC5/Djangonew2.png" alt="Djangonew2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Kjw22TB/Laravel-Comment3.png" alt="Laravel-Comment3" border="0"></a>
 
 _Erase the comment by clicking on **"trash"** icon._
 
