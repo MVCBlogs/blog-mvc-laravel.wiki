@@ -46,7 +46,7 @@
 
 <a href="https://ibb.co/VY06bbs"><img src="https://i.ibb.co/7txhBBq/applaravel11.png" alt="applaravel11" border="0"></a>
 
-<a href="https://ibb.co/TWStttr"><img src="https://i.ibb.co/KKkWWWm/applaravel22.png" alt="applaravel22" border="0"></a>
+<a href="https://ibb.co/kGTbWx1"><img src="https://i.ibb.co/YNSnq3Z/Djangonew.png" alt="Djangonew" border="0"></a>
 
 2. Comments Creation -> Click on Post Title and fill the form
 
@@ -54,7 +54,7 @@
 
 <a href="https://ibb.co/KGkHZ1L"><img src="https://i.ibb.co/pP8pDmR/comment2.png" alt="comment2" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/bHpNjwC/comment3.png" alt="comment3" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/YjRxgC5/Djangonew2.png" alt="Djangonew2" border="0"></a>
 
 _Erase the comment by clicking on **"trash"** icon._
 
